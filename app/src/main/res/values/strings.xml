@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RoomMVVMDemo</string>
+    <string name="hint_title">Titre de la note</string>
+    <string name="hint_description">Description de la note</string>
+    <string name="btn_add">Ajouter</string>
+    <string name="btn_delete_all">Supprimer Tout</string>
+    <string name="msg_all_deleted">Toutes les notes ont été supprimées</string>
+    <string name="msg_deleted">Note supprimée</string>
+    <string name="msg_fill_fields">Remplir le titre et la description</string>
+    <string name="msg_added">Note ajoutée</string>
+</resources>
